@@ -77,13 +77,24 @@ ou *fault* no serial.
 
 | Teste | Fase 1 | Fase 2 | Fase 3 | Evidência |
 |---|---|---|---|---|
-| T1 Compilação | OK | OK (warning esperado no `return`) | OK (warning esperado no `return`) | — |
-| T2 Gravação | OK | OK | OK | Vídeos das fases |
-| T3 LED0 | OK | OK | OK | Vídeos das fases |
-| T4 LED1 | n/a | OK | OK | Vídeos das fases 2 e 3 |
-| T5 Vídeo | n/a | OK | OK | Vídeos das fases 2 e 3 |
-| T6 Independência | n/a | OK | OK | Vídeos das fases 2 e 3 |
-| T7 Estabilidade | OK | OK | OK | — |
-| T8 Reset | OK | OK | OK | — |
+| T1 Compilação | OK | OK (warning esperado no `return`) | OK (warning esperado no `return`) |
+| T2 Gravação | OK | OK | OK |
+| T3 LED0 | OK | OK | OK |
+| T4 LED1 | n/a | OK | OK |
+| T5 Vídeo | n/a | OK | OK |
+| T6 Independência | n/a | OK | OK |
+| T7 Estabilidade | OK | OK | OK |
+| T8 Reset | OK | OK | OK |
+
+Vídeos de Evidência
+
+Video fase 2:
+https://github.com/user-attachments/assets/54cd69e2-9cf0-421d-a288-1b9f7ed30097
+
+
+Video fase 3 (desafio):
+https://github.com/user-attachments/assets/1798c7f0-5b8c-4b5c-80e0-ae60d76b2658
+
+
 
 Todos os testes foram executados com sucesso. Os vídeos de cada fase estão na pasta do repositório.
