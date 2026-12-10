@@ -79,5 +79,5 @@ int main(void)
         return;
     }
 
-    printk("LED0: 1000 ms | LED1: 500 ms\n");
+    printk("LED0: 1000 ms | LED1: 350 ms\n");
 }
